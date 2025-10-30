@@ -1,5 +1,5 @@
-import {GreetService} from "./bindings/changeme";
 import {Events} from "@wailsio/runtime";
+import {GreetService} from "./bindings/github.com/bbq-yaozi/bubble/internal/service/index.js";
 
 const resultElement = document.getElementById('result');
 const timeElement = document.getElementById('time');
